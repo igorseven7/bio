@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <!-- Configuração para garantir a responsividade e a otimização mobile -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Menu de Links - Link in Bio</title>
+    <!-- Importação do Tailwind CSS para estilização rápida e responsiva -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Define a fonte Poppins como padrão */
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif; /* FONTE ALTERADA PARA POPPINS */
+            background-color: #f7f7f9; /* Fundo cinza claro suave */
+        }
+        
+        /* Estilos personalizados para o container principal */
+        .link-container {
+            max-width: 440px; /* Largura máxima ideal para mobile e tablets */
+        }
+        
+        /* Efeito de hover e clique para os links */
+        .link-item {
+            transition: transform 0.2s, box-shadow 0.2s;
+            cursor: pointer;
+        }
+        .link-item:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+        .link-item:active {
+            transform: translateY(0);
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col items-center p-4">
+
+    <!-- Container Principal do Link in Bio -->
+    <div class="link-container w-full">
+
+        <!-- Seção de Perfil/Cabeçalho -->
+        <header class="text-center mb-8 pt-4">
+            <!-- Placeholder para Foto de Perfil (substitua a URL da imagem) -->
+            <img 
+                src="https://i.imgur.com/rAYnqKz.jpeg" 
+                alt="Foto de Perfil" 
+                class="w-28 h-28 rounded-full mx-auto mb-4 border-4 border-white shadow-md object-cover"
+                onerror="this.onerror=null; this.src='https://placehold.co/120x120/4f46e5/ffffff?text=FOTO+PERFIL';"
+            >
+            <h1 class="text-2xl font-bold text-gray-800">@anunciosparavendermais</h1>
+            <p class="text-gray-500 mt-1">Especialista em Tráfego Pago e Marketing Digital</p>
+        </header>
+
+        <!-- Lista de Links -->
+        <main id="link-list" class="space-y-4">
+            
+            <!-- Link 1: Curso Aprender Tráfego pago (Índigo) -->
+            <!-- ALTERE o href="#" AQUI com seu link real -->
+            <a href="https://pay.hotmart.com/U76068275H?off=28bdaavu&checkoutMode=6" target="_blank" class="link-item flex justify-center items-center w-full p-4 text-white font-semibold text-center rounded-xl shadow-lg bg-indigo-600 hover:bg-indigo-700">
+                Curso Aprender Tráfego pago
+            </a>
+
+            <!-- Link 2: Curso Promessa Certa (Verde) -->
+            <!-- ALTERE o href="#" AQUI com seu link real -->
+            <a href="#" target="_blank" class="link-item flex justify-center items-center w-full p-4 text-white font-semibold text-center rounded-xl shadow-lg bg-green-600 hover:bg-green-700">
+                (EM BREVE) Curso Promessa Certa
+            </a>
+
+            <!-- Link 3: Comunidade tráfego pago e marketing digital (Rosa) -->
+            <!-- ALTERE o href="#" AQUI com seu link real -->
+            <a href="https://payfast.greenn.com.br/146556" target="_blank" class="link-item flex justify-center items-center w-full p-4 text-white font-semibold text-center rounded-xl shadow-lg bg-pink-600 hover:bg-pink-700">
+                Comunidade tráfego pago e marketing digital
+            </a>
+
+            <!-- Link 4: Aplicação para mentoria de tráfego pago (Tom de Verde-Água Mais Claro) -->
+            <!-- ALTERE o href="#" AQUI com seu link real -->
+            <a href="#" target="_blank" class="link-item flex justify-center items-center w-full p-4 text-white font-semibold text-center rounded-xl shadow-lg bg-cyan-500 hover:bg-cyan-600">
+                (EM BREVE) Aplicação para mentoria de tráfego pago
+            </a>
+
+            <!-- Link 5: Aplicação para meu serviço de tráfego pago (Tom de Verde-Água Médio) -->
+            <!-- ALTERE o href="#" AQUI com seu link real -->
+            <a href="#" target="_blank" class="link-item flex justify-center items-center w-full p-4 text-white font-semibold text-center rounded-xl shadow-lg bg-teal-600 hover:bg-teal-700">
+                (EM BREVE) Aplicação para meu serviço de tráfego pago
+            </a>
+
+            <!-- Link 6: Aplicação para coprodução (Tom de Verde-Água Mais Escuro) -->
+            <!-- ALTERE o href="#" AQUI com seu link real -->
+            <a href="#" target="_blank" class="link-item flex justify-center items-center w-full p-4 text-white font-semibold text-center rounded-xl shadow-lg bg-teal-700 hover:bg-teal-800">
+                (EM BREVE) Aplicação para coprodução
+            </a>
+        </main>
+
+        <!-- Rodapé/Assinatura -->
+        <footer class="text-center mt-12 text-sm text-gray-400">
+            Página criada para Igor Carvalhosa | Marketing Digital
+        </footer>
+    </div>
+
+</body>
+</html>
